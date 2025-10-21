@@ -9,10 +9,10 @@ Each parcel of land exists as a **unique NFT** on Hedera, ensuring transparent, 
 
 This project leverages **Hedera Token Service (HTS)**, **Hedera Smart Contracts**, and **Mirror Node APIs** to create a **Web3-based land registry system** that supports:
 
-- NFT-based land parcel representation  
-- On-chain land development tracking  
-- Transparent audit trails of ownership  
-- Tokenized in-app economy and governance
+- NFT-based land parcel representation.  
+- On-chain land development tracking.  
+- Transparent audit trails of ownership.  
+- Tokenized in-app economy and governance.
 
 ---
 
